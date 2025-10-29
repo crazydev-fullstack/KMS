@@ -1,0 +1,54 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+
+# === Virtual environment ===
+.venv/
+env/
+venv/
+ENV/
+
+# === IDE / Editor ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# === Logs and cache ===
+*.log
+*.csv
+*.dat
+*.pid
+*.seed
+*.tgz
+.cache/
+coverage/
+*.coverage
+htmlcov/
+
+# === Environment variables ===
+.env
+.env.local
+.env.*.local
+
+# === Jupyter / notebooks ===
+.ipynb_checkpoints/
+
+# === Docs build output ===
+doc/_build/
+doc/build/
+site/
+
+# === Misc ===
+*.swp
+*.swo
+*.bak
+*.tmp
